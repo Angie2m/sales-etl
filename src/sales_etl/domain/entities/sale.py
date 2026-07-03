@@ -10,3 +10,10 @@ class Sale:
 
     def subtotal(self) -> float:
         return self.quantity * self.price
+
+    def is_valid(self) -> bool: #metodo de validacion
+        return (
+            self.product != ""
+            and self.quantity > 0
+            and self.price > 0
+        )
